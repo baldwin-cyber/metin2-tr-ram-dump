@@ -1,0 +1,126 @@
+{
+  "schema": "wanta-dump-manifest-1",
+  "module": "metin2client.exe",
+  "pid": 0,
+  "capturedUtc": "",
+  "imageBase": "0x00E20000",
+  "sizeOfImage": 77619200,
+  "entryRva": "0x042F69B6",
+  "timestamp": "0x6AD5E901",
+  "buildTag": "metin2client.exe@6ad5e901",
+  "dumpFile": "metin2client.exe.unpacked.bin",
+  "dumpBytes": 77619200,
+  "unreadableBytes": 0,
+  "sha256": "5f2dc1ff3b8d0f6d0c3bc027184fda601b90dc85368b1415e34764620abfd18b",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x00001000",
+      "vsize": 43345290,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x60000020",
+      "executable": true
+    },
+    {
+      "name": ".rdata",
+      "rva": "0x02958000",
+      "vsize": 1561038,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x40000040",
+      "executable": false
+    },
+    {
+      "name": ".data",
+      "rva": "0x02AD6000",
+      "vsize": 5046396,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0xC0000040",
+      "executable": false
+    },
+    {
+      "name": ".data1",
+      "rva": "0x02FA7000",
+      "vsize": 2272,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0xC0000040",
+      "executable": false
+    },
+    {
+      "name": ".vmp1",
+      "rva": "0x02FA8000",
+      "vsize": 50294,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x40000040",
+      "executable": false
+    },
+    {
+      "name": ".vmp0",
+      "rva": "0x02FB5000",
+      "vsize": 4004736,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x40000040",
+      "executable": false
+    },
+    {
+      "name": ".cb_s",
+      "rva": "0x03387000",
+      "vsize": 204,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x60000020",
+      "executable": true
+    },
+    {
+      "name": ".cb_t",
+      "rva": "0x03388000",
+      "vsize": 8,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x60000020",
+      "executable": true
+    },
+    {
+      "name": ".vmp2",
+      "rva": "0x03389000",
+      "vsize": 2419879,
+      "rawPtr": 0,
+      "rawSize": 0,
+      "flags": "0x60000060",
+      "executable": true
+    },
+    {
+      "name": ".vmp3",
+      "rva": "0x035D8000",
+      "vsize": 21141120,
+      "rawPtr": 1024,
+      "rawSize": 21141504,
+      "flags": "0x60000060",
+      "executable": true
+    },
+    {
+      "name": ".reloc",
+      "rva": "0x04A02000",
+      "vsize": 1428,
+      "rawPtr": 21142528,
+      "rawSize": 1536,
+      "flags": "0x40000040",
+      "executable": false
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0x04A03000",
+      "vsize": 9114,
+      "rawPtr": 21144064,
+      "rawSize": 9216,
+      "flags": "0x40000040",
+      "executable": false
+    }
+  ],
+  "modules": []
+}

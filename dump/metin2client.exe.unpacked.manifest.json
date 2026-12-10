@@ -1,21 +1,21 @@
 {
   "schema": "wanta-dump-manifest-1",
   "module": "metin2client.exe",
-  "pid": 0,
-  "capturedUtc": "",
-  "imageBase": "0x00E20000",
-  "sizeOfImage": 77619200,
-  "entryRva": "0x042F69B6",
-  "timestamp": "0x6AD5E901",
-  "buildTag": "metin2client.exe@6ad5e901",
+  "pid": 7740,
+  "capturedUtc": "2026-12-10T04:10:39Z",
+  "imageBase": "0x350000",
+  "sizeOfImage": 77639680,
+  "entryRva": "0x35e0f52",
+  "timestamp": "0x6b120e7c",
+  "buildTag": "metin2client.exe@6b120e7c",
   "dumpFile": "metin2client.exe.unpacked.bin",
-  "dumpBytes": 77619200,
+  "dumpBytes": 77639680,
   "unreadableBytes": 0,
-  "sha256": "5f2dc1ff3b8d0f6d0c3bc027184fda601b90dc85368b1415e34764620abfd18b",
+  "sha256": "5d3877c4d94b922ff65bfa0b4a82f17347b839f0f3ff72422d0c7c15f8474046",
   "sections": [
     {
       "name": ".text",
-      "rva": "0x00001000",
+      "rva": "0x1000",
       "vsize": 43345290,
       "rawPtr": 0,
       "rawSize": 0,
@@ -24,7 +24,7 @@
     },
     {
       "name": ".rdata",
-      "rva": "0x02958000",
+      "rva": "0x2958000",
       "vsize": 1561038,
       "rawPtr": 0,
       "rawSize": 0,
@@ -33,25 +33,25 @@
     },
     {
       "name": ".data",
-      "rva": "0x02AD6000",
+      "rva": "0x2ad6000",
       "vsize": 5046396,
       "rawPtr": 0,
       "rawSize": 0,
-      "flags": "0xC0000040",
+      "flags": "0xc0000040",
       "executable": false
     },
     {
       "name": ".data1",
-      "rva": "0x02FA7000",
+      "rva": "0x2fa7000",
       "vsize": 2272,
       "rawPtr": 0,
       "rawSize": 0,
-      "flags": "0xC0000040",
+      "flags": "0xc0000040",
       "executable": false
     },
     {
       "name": ".vmp1",
-      "rva": "0x02FA8000",
+      "rva": "0x2fa8000",
       "vsize": 50294,
       "rawPtr": 0,
       "rawSize": 0,
@@ -60,7 +60,7 @@
     },
     {
       "name": ".vmp0",
-      "rva": "0x02FB5000",
+      "rva": "0x2fb5000",
       "vsize": 4004736,
       "rawPtr": 0,
       "rawSize": 0,
@@ -69,7 +69,7 @@
     },
     {
       "name": ".cb_s",
-      "rva": "0x03387000",
+      "rva": "0x3387000",
       "vsize": 204,
       "rawPtr": 0,
       "rawSize": 0,
@@ -78,7 +78,7 @@
     },
     {
       "name": ".cb_t",
-      "rva": "0x03388000",
+      "rva": "0x3388000",
       "vsize": 8,
       "rawPtr": 0,
       "rawSize": 0,
@@ -87,8 +87,8 @@
     },
     {
       "name": ".vmp2",
-      "rva": "0x03389000",
-      "vsize": 2419879,
+      "rva": "0x3389000",
+      "vsize": 2427861,
       "rawPtr": 0,
       "rawSize": 0,
       "flags": "0x60000060",
@@ -96,31 +96,512 @@
     },
     {
       "name": ".vmp3",
-      "rva": "0x035D8000",
-      "vsize": 21141120,
+      "rva": "0x35da000",
+      "vsize": 21155072,
       "rawPtr": 1024,
-      "rawSize": 21141504,
+      "rawSize": 21155328,
       "flags": "0x60000060",
       "executable": true
     },
     {
       "name": ".reloc",
-      "rva": "0x04A02000",
-      "vsize": 1428,
-      "rawPtr": 21142528,
+      "rva": "0x4a07000",
+      "vsize": 1524,
+      "rawPtr": 21156352,
       "rawSize": 1536,
       "flags": "0x40000040",
       "executable": false
     },
     {
       "name": ".rsrc",
-      "rva": "0x04A03000",
+      "rva": "0x4a08000",
       "vsize": 9114,
-      "rawPtr": 21144064,
+      "rawPtr": 21157888,
       "rawSize": 9216,
       "flags": "0x40000040",
       "executable": false
     }
   ],
-  "modules": []
+  "modules": [
+    {
+      "name": "metin2client.exe",
+      "base": "0x00350000",
+      "size": 77639680
+    },
+    {
+      "name": "ntdll.dll",
+      "base": "0x77C50000",
+      "size": 1720320
+    },
+    {
+      "name": "KERNEL32.DLL",
+      "base": "0x76B90000",
+      "size": 983040
+    },
+    {
+      "name": "KERNELBASE.dll",
+      "base": "0x774B0000",
+      "size": 2330624
+    },
+    {
+      "name": "apphelp.dll",
+      "base": "0x6A970000",
+      "size": 671744
+    },
+    {
+      "name": "USER32.dll",
+      "base": "0x75BB0000",
+      "size": 1691648
+    },
+    {
+      "name": "win32u.dll",
+      "base": "0x76920000",
+      "size": 98304
+    },
+    {
+      "name": "GDI32.dll",
+      "base": "0x770C0000",
+      "size": 143360
+    },
+    {
+      "name": "gdi32full.dll",
+      "base": "0x76830000",
+      "size": 946176
+    },
+    {
+      "name": "msvcp_win.dll",
+      "base": "0x76A30000",
+      "size": 503808
+    },
+    {
+      "name": "ucrtbase.dll",
+      "base": "0x779B0000",
+      "size": 1179648
+    },
+    {
+      "name": "ole32.dll",
+      "base": "0x76940000",
+      "size": 929792
+    },
+    {
+      "name": "RPCRT4.dll",
+      "base": "0x76AD0000",
+      "size": 757760
+    },
+    {
+      "name": "combase.dll",
+      "base": "0x765B0000",
+      "size": 2621440
+    },
+    {
+      "name": "IMM32.dll",
+      "base": "0x75AC0000",
+      "size": 151552
+    },
+    {
+      "name": "imagehlp.dll",
+      "base": "0x76470000",
+      "size": 102400
+    },
+    {
+      "name": "WS2_32.dll",
+      "base": "0x77440000",
+      "size": 405504
+    },
+    {
+      "name": "ADVAPI32.dll",
+      "base": "0x76330000",
+      "size": 512000
+    },
+    {
+      "name": "msvcrt.dll",
+      "base": "0x75AF0000",
+      "size": 782336
+    },
+    {
+      "name": "sechost.dll",
+      "base": "0x77310000",
+      "size": 487424
+    },
+    {
+      "name": "bcrypt.dll",
+      "base": "0x76AB0000",
+      "size": 102400
+    },
+    {
+      "name": "SHELL32.dll",
+      "base": "0x75D50000",
+      "size": 6139904
+    },
+    {
+      "name": "OLEAUT32.dll",
+      "base": "0x76490000",
+      "size": 614400
+    },
+    {
+      "name": "python27.dll",
+      "base": "0x1E000000",
+      "size": 2486272
+    },
+    {
+      "name": "WINMM.dll",
+      "base": "0x729E0000",
+      "size": 163840
+    },
+    {
+      "name": "d3d8.dll",
+      "base": "0x6B160000",
+      "size": 749568
+    },
+    {
+      "name": "DecryptionModule.dll",
+      "base": "0x5EC90000",
+      "size": 8400896
+    },
+    {
+      "name": "psw_tnt.dll",
+      "base": "0x6AA60000",
+      "size": 258048
+    },
+    {
+      "name": "DevIL.dll",
+      "base": "0x10000000",
+      "size": 1519616
+    },
+    {
+      "name": "VERSION.dll",
+      "base": "0x712B0000",
+      "size": 32768
+    },
+    {
+      "name": "granny2.dll",
+      "base": "0x5F580000",
+      "size": 688128
+    },
+    {
+      "name": "mss32.dll",
+      "base": "0x21100000",
+      "size": 389120
+    },
+    {
+      "name": "DINPUT8.dll",
+      "base": "0x6FC10000",
+      "size": 225280
+    },
+    {
+      "name": "WTSAPI32.dll",
+      "base": "0x71290000",
+      "size": 61440
+    },
+    {
+      "name": "MSVCR90.dll",
+      "base": "0x6E1D0000",
+      "size": 667648
+    },
+    {
+      "name": "kernel.appcore.dll",
+      "base": "0x73CE0000",
+      "size": 61440
+    },
+    {
+      "name": "d3d8thk.dll",
+      "base": "0x6FBC0000",
+      "size": 28672
+    },
+    {
+      "name": "dwmapi.dll",
+      "base": "0x6FEE0000",
+      "size": 155648
+    },
+    {
+      "name": "IPHLPAPI.DLL",
+      "base": "0x73320000",
+      "size": 204800
+    },
+    {
+      "name": "gameforge_api.dll",
+      "base": "0x5F4A0000",
+      "size": 860160
+    },
+    {
+      "name": "SHLWAPI.dll",
+      "base": "0x77AD0000",
+      "size": 299008
+    },
+    {
+      "name": "CRYPT32.dll",
+      "base": "0x77B20000",
+      "size": 1044480
+    },
+    {
+      "name": "libcef.dll",
+      "base": "0x05600000",
+      "size": 169500672
+    },
+    {
+      "name": "WINTRUST.dll",
+      "base": "0x773D0000",
+      "size": 364544
+    },
+    {
+      "name": "COMDLG32.dll",
+      "base": "0x770F0000",
+      "size": 716800
+    },
+    {
+      "name": "shcore.dll",
+      "base": "0x776F0000",
+      "size": 552960
+    },
+    {
+      "name": "SpeedTreeRT.dll",
+      "base": "0x0F7B0000",
+      "size": 1806336
+    },
+    {
+      "name": "COMCTL32.dll",
+      "base": "0x70E10000",
+      "size": 577536
+    },
+    {
+      "name": "dbghelp.dll",
+      "base": "0x6D330000",
+      "size": 1748992
+    },
+    {
+      "name": "dxgi.dll",
+      "base": "0x6FAD0000",
+      "size": 806912
+    },
+    {
+      "name": "PROPSYS.dll",
+      "base": "0x71530000",
+      "size": 786432
+    },
+    {
+      "name": "UIAutomationCore.DLL",
+      "base": "0x6F850000",
+      "size": 2568192
+    },
+    {
+      "name": "OLEACC.dll",
+      "base": "0x6F2D0000",
+      "size": 339968
+    },
+    {
+      "name": "USERENV.dll",
+      "base": "0x71350000",
+      "size": 151552
+    },
+    {
+      "name": "NETAPI32.dll",
+      "base": "0x6FEC0000",
+      "size": 81920
+    },
+    {
+      "name": "Secur32.dll",
+      "base": "0x72A10000",
+      "size": 40960
+    },
+    {
+      "name": "HID.DLL",
+      "base": "0x6FEB0000",
+      "size": 40960
+    },
+    {
+      "name": "WINHTTP.dll",
+      "base": "0x75810000",
+      "size": 827392
+    },
+    {
+      "name": "chrome_elf.dll",
+      "base": "0x51E30000",
+      "size": 1245184
+    },
+    {
+      "name": "DWrite.dll",
+      "base": "0x6F560000",
+      "size": 2146304
+    },
+    {
+      "name": "UxTheme.dll",
+      "base": "0x70D40000",
+      "size": 475136
+    },
+    {
+      "name": "WINSPOOL.DRV",
+      "base": "0x6F4E0000",
+      "size": 512000
+    },
+    {
+      "name": "ncrypt.dll",
+      "base": "0x70250000",
+      "size": 135168
+    },
+    {
+      "name": "USP10.dll",
+      "base": "0x6FE90000",
+      "size": 94208
+    },
+    {
+      "name": "urlmon.dll",
+      "base": "0x6EF20000",
+      "size": 1757184
+    },
+    {
+      "name": "d3d9.dll",
+      "base": "0x70000000",
+      "size": 1646592
+    },
+    {
+      "name": "dxva2.dll",
+      "base": "0x6FE70000",
+      "size": 114688
+    },
+    {
+      "name": "wevtapi.dll",
+      "base": "0x6B300000",
+      "size": 299008
+    },
+    {
+      "name": "CRYPTUI.dll",
+      "base": "0x6EEE0000",
+      "size": 258048
+    },
+    {
+      "name": "credui.dll",
+      "base": "0x6F0D0000",
+      "size": 73728
+    },
+    {
+      "name": "dhcpcsvc.DLL",
+      "base": "0x732E0000",
+      "size": 90112
+    },
+    {
+      "name": "WININET.dll",
+      "base": "0x6EA80000",
+      "size": 4542464
+    },
+    {
+      "name": "ESENT.dll",
+      "base": "0x6E540000",
+      "size": 2928640
+    },
+    {
+      "name": "MSVCP60.dll",
+      "base": "0x780C0000",
+      "size": 397312
+    },
+    {
+      "name": "srvcli.dll",
+      "base": "0x6E820000",
+      "size": 118784
+    },
+    {
+      "name": "netutils.dll",
+      "base": "0x6E810000",
+      "size": 45056
+    },
+    {
+      "name": "windows.storage.dll",
+      "base": "0x74E60000",
+      "size": 6393856
+    },
+    {
+      "name": "Wldp.dll",
+      "base": "0x74E30000",
+      "size": 151552
+    },
+    {
+      "name": "DSROLE.DLL",
+      "base": "0x6FBA0000",
+      "size": 36864
+    },
+    {
+      "name": "WKSCLI.DLL",
+      "base": "0x6E520000",
+      "size": 69632
+    },
+    {
+      "name": "SAMCLI.DLL",
+      "base": "0x6E500000",
+      "size": 86016
+    },
+    {
+      "name": "SSPICLI.DLL",
+      "base": "0x729B0000",
+      "size": 135168
+    },
+    {
+      "name": "iertutil.dll",
+      "base": "0x6E840000",
+      "size": 2326528
+    },
+    {
+      "name": "MSASN1.dll",
+      "base": "0x70F00000",
+      "size": 57344
+    },
+    {
+      "name": "CRYPTBASE.DLL",
+      "base": "0x71E20000",
+      "size": 40960
+    },
+    {
+      "name": "bcryptPrimitives.dll",
+      "base": "0x77780000",
+      "size": 389120
+    },
+    {
+      "name": "NTASN1.dll",
+      "base": "0x70280000",
+      "size": 163840
+    },
+    {
+      "name": "CB.cbm",
+      "base": "0x60310000",
+      "size": 10399744
+    },
+    {
+      "name": "PSAPI.DLL",
+      "base": "0x77430000",
+      "size": 24576
+    },
+    {
+      "name": "NSI.dll",
+      "base": "0x77C20000",
+      "size": 28672
+    },
+    {
+      "name": "cscapi.dll",
+      "base": "0x6FF70000",
+      "size": 57344
+    },
+    {
+      "name": "inputhost.dll",
+      "base": "0x6E410000",
+      "size": 970752
+    },
+    {
+      "name": "wintypes.dll",
+      "base": "0x70870000",
+      "size": 905216
+    },
+    {
+      "name": "CoreUIComponents.dll",
+      "base": "0x70A00000",
+      "size": 2617344
+    },
+    {
+      "name": "CoreMessaging.dll",
+      "base": "0x70960000",
+      "size": 634880
+    },
+    {
+      "name": "ntmarta.dll",
+      "base": "0x75990000",
+      "size": 167936
+    }
+  ]
 }

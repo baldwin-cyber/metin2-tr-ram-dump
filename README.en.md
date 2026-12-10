@@ -1,16 +1,16 @@
 # 🧠 Metin2 TR — `metin2client.exe` Memory Dump (RAM Dump)
 
-**A working-set memory image of the GameForge TR Metin2 game client — public, SHA-256 verifiable and up to date (23.11.2026).**
+**A working-set memory image of the GameForge TR Metin2 game client — public, SHA-256 verifiable and up to date (10.12.2026).**
 
-[![Dump date](https://img.shields.io/badge/dump-23.11.2026-0b7286)](dump/metin2client.exe.unpacked.bin)
-[![Build](https://img.shields.io/badge/build-metin2client.exe%406ad5e901-3b82f6)](dump/metin2client.exe.unpacked.manifest.json)
+[![Dump date](https://img.shields.io/badge/dump-10.12.2026-0b7286)](dump/metin2client.exe.unpacked.bin)
+[![Build](https://img.shields.io/badge/build-metin2client.exe%406b120e7c-3b82f6)](dump/metin2client.exe.unpacked.manifest.json)
 [![SHA-256](https://img.shields.io/badge/sha256-verified-2ea44f)](SHA256SUMS.txt)
 
 > [!IMPORTANT]
-> **The data is current.** The dump was captured **on 23 November 2026** while the client was running, with the **VMProtect layer already unpacked in memory**.
+> **The data is current.** The dump was captured **on 10 December 2026** while the client was running, with the **VMProtect layer already unpacked in memory**.
 >
-> - Build tag: `metin2client.exe@6ad5e901` · PE timestamp **2026-10-19 09:55:13 UTC** (MSVC 14.28)
-> - Captured 4 days after that build → it reflects the client's current version
+> - Build tag: `metin2client.exe@6b120e7c` · PE timestamp **2026-12-04 00:51:08 UTC** (MSVC 14.28)
+> - Captured 6 days after that build → it reflects the client's current version
 > - **Unreadable bytes: 0** (the capture is complete)
 > - Verify with `SHA256SUMS.txt`
 
@@ -18,10 +18,10 @@
 
 | File | Size | Description |
 |---|---:|---|
-| `dump/metin2client.exe.unpacked.bin` | 77,619,200 B (74.0 MiB) | **Flat memory image** — file offset == RVA |
-| `dump/metin2client.exe.unpacked.manifest.json` | 2,779 B | Section map, build tag, SHA-256 |
+| `dump/metin2client.exe.unpacked.bin` | 77,639,680 B (74.0 MiB) | **Flat memory image** — file offset == RVA |
+| `dump/metin2client.exe.unpacked.manifest.json` | 12,047 B | Section map, build tag, SHA-256 |
 | `tools/dump_inspect.py` | ~9 KB | Dependency-free Python 3 inspector |
-| `SHA256SUMS.txt` | 141 B | Checksum list |
+| `SHA256SUMS.txt` | 102 B | Checksum list |
 
 ## Key facts
 
@@ -30,9 +30,9 @@
 | Format | Flat memory image — **file offset == RVA** (file size == SizeOfImage) |
 | PE header | At offset `0x0` (MZ / PE\0\0, PE32, x86) |
 | Packer | **VMProtect**, unpacked in memory at capture time |
-| ImageBase | `0x00E20000` |
-| EntryPoint RVA | `0x042F69B6` (inside **.vmp3**) |
-| TimeDateStamp | `0x6AD5E901` → 2026-10-19 09:55:13 UTC |
+| ImageBase | `0x00350000` |
+| EntryPoint RVA | `0x035E0F52` (inside **.vmp3**) |
+| TimeDateStamp | `0x6B120E7C` → 2026-12-04 00:51:08 UTC |
 | DllCharacteristics | `0x8140` (ASLR + DEP + TERMINAL_SERVER_AWARE) |
 
 ### Sections
@@ -47,10 +47,10 @@
 | `.vmp0` | 0x02FB5000 | 4,004,736 | VMProtect |
 | `.cb_s` | 0x03387000 | 204 | code |
 | `.cb_t` | 0x03388000 | 8 | code |
-| `.vmp2` | 0x03389000 | 2,419,879 | VMProtect code (RX) |
-| `.vmp3` | 0x035D8000 | 21,141,120 | VMProtect code (RX) |
-| `.reloc` | 0x04A02000 | 1,428 | relocations |
-| `.rsrc` | 0x04A03000 | 9,114 | resources |
+| `.vmp2` | 0x03389000 | 2,427,861 | VMProtect code (RX) |
+| `.vmp3` | 0x035DA000 | 21,155,072 | VMProtect code (RX) |
+| `.reloc` | 0x04A07000 | 1,524 | relocations |
+| `.rsrc` | 0x04A08000 | 9,114 | resources |
 
 ### Notable imports
 
@@ -75,14 +75,14 @@ python tools/dump_inspect.py extract --section .text --out text.bin
 python tools/dump_inspect.py sha256
 ~~~
 
-In IDA Pro load it as a **Raw binary** with load address `0x00E20000` (little endian); in Ghidra use **Import File → Raw Binary** with the same base address. Note that the PE header's `PointerToRawData` values describe the original packed EXE layout and are meaningless for this flat image — **file offset equals RVA**.
+In IDA Pro load it as a **Raw binary** with load address `0x00350000` (little endian); in Ghidra use **Import File → Raw Binary** with the same base address. Note that the PE header's `PointerToRawData` values describe the original packed EXE layout and are meaningless for this flat image — **file offset equals RVA**.
 
 ## Notes
 
 1. This is a **live** capture: globals hold their values at capture time, not their initial values.
 2. Part of the code remains virtualized by VMProtect (`.vmp0` / `.vmp2` / `.vmp3`).
 3. Only the `metin2client.exe` module is included; helper modules such as `libcef.dll` are **not** in this file.
-4. `capturedUtc` is empty in the manifest; the capture date comes from the file timestamp (2026-11-23 19:49).
+4. The manifest records `capturedUtc` and `pid` (7740); the build date is derived from the PE timestamp (2026-12-04 00:51:08 UTC).
 
 ## License
 
@@ -91,5 +91,5 @@ Tools are MIT licensed. The raw dump belongs to the respective copyright holders
 ---
 
 <div align="center">
-<sub>Metin2 TR memory dump · public release · 2026-11-23 · SHA-256 verified</sub>
+<sub>Metin2 TR memory dump · public release · 2026-12-10 · SHA-256 verified</sub>
 </div>
